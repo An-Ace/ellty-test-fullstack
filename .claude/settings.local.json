@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:ellty.notion.site)",
+      "WebFetch(domain:prod-files-secure.s3.us-west-2.amazonaws.com)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(npm test *)",
+      "Bash(rm -f src/App.js src/App.test.js src/index.js src/logo.svg src/reportWebVitals.js src/setupTests.js)",
+      "Read(//c/c/Test/ellity/test-fullstack/frontend/**)",
+      "Bash(rm -rf data)",
+      "Bash(PORT=4001 node dist/index.js)"
+    ]
+  }
+}
